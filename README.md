@@ -1,5 +1,7 @@
 <div align="center">
 
+![Vibe Coding](assets/vibe-coding.gif)
+
 ![Banner](assets/banner.svg)
 
 # Abdelrahman Barakat
