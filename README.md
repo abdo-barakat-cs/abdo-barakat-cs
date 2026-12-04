@@ -14,6 +14,12 @@
 
 > This profile is a manual, not a poster. Everything below is real: no invented numbers, no borrowed claims.
 
+<div align="center">
+
+![vibe coding](assets/vibe-coding.svg)
+
+</div>
+
 ## 📋 Specifications
 
 | Field | Value |
@@ -22,9 +28,35 @@
 | **Role** | Computer Science Student · Applied AI Engineer |
 | **Education** | Alamein International University |
 | **Focus** | AI Response Evaluation · Data Annotation · Python |
-| **Languages** | Python · Java · JavaScript · HTML · CSS · R |
+| **Languages** | Python · Java |
 | **Tools** | Git · GitHub · VS Code |
 | **Status** | Building and learning |
+
+## 💼 Experience
+
+**Computer Science Student** — Alamein International University · 2025 — Present
+
+Studying Computer Science, with coursework projects in Java and Python.
+
+**Applied AI Engineer** — AI Response Evaluation · Data Annotation
+
+Evaluating AI responses and annotating data.
+
+## 🖥️ Terminal
+
+<div align="center">
+
+![Terminal](assets/terminal.svg)
+
+</div>
+
+## 💻 Pythonic
+
+<div align="center">
+
+![Pythonic](assets/pythonic.svg)
+
+</div>
 
 ## 📦 Installed packages
 
@@ -35,10 +67,19 @@
 | [Campus Lost and Found System](https://github.com/abdo-barakat-cs/LostFoundLinkedList) | `v1.0.0` | Java Swing app with SQLite. Hand-built BST, queue, linked lists, merge sort. |
 | [Portfolio](https://github.com/abdo-barakat-cs/portfolio) | `v2026.12` | Personal portfolio site — single self-contained page. |
 
+## 🌱 Currently learning
+
+- Vibe Coding
+
 ## 📊 Telemetry
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdo-barakat-cs&show_icons=true&theme=github_dark)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdo-barakat-cs&layout=compact&theme=github_dark)
+
+## 🐍 Activity
+
+![Snake](https://raw.githubusercontent.com/abdo-barakat-cs/abdo-barakat-cs/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+![Snake](https://raw.githubusercontent.com/abdo-barakat-cs/abdo-barakat-cs/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 
 ## 🧾 Changelog
 
@@ -48,6 +89,7 @@
 - **2026-12** — `docs:` this profile became a manual.
 - **2026-12** — `feat:` added the Campus Lost and Found System.
 - **2026-12** — `feat:` published the portfolio code as its own repo.
+- **2026-12** — `docs:` added vibe coding animation, terminal, Pythonic scene, experience, and the contribution snake.
 
 ## 📜 Certification
 
