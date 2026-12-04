@@ -57,6 +57,8 @@
 | [Campus Lost and Found System](https://github.com/abdo-barakat-cs/LostFoundLinkedList) | `v1.0.0` | Java Swing app with SQLite. Hand-built BST, queue, linked lists, merge sort. |
 | [Portfolio](https://github.com/abdo-barakat-cs/portfolio) | `v2026.12` | Personal portfolio site — single self-contained page. |
 
+More: [all repositories](https://github.com/abdo-barakat-cs?tab=repositories)
+
 ## 🗺️ How they work
 
 ### University Gradebook System
@@ -115,6 +117,10 @@
 - **2026-12** — `feat:` published the portfolio code as its own repo.
 - **2026-12** — `docs:` added terminal, experience, learning, and the contribution snake.
 - **2026-12** — `docs:` swapped the custom animations for the Elhadad-style set: animated banner, project flow diagrams, and stack diagram.
+- **2026-12** — `docs:` rebuilt the terminal with the Elhadad-style typing system (clip-path typewriter, 22s loop).
+- **2026-12** — `docs:` rebuilt the project flows as networks with moving balls.
+- **2026-12** — `docs:` rebuilt the tech stack as columns (used vs learning) and restyled experience.
+- **2026-12** — `feat:` the contribution snake went live; added the animated Vibe Coding GIF at the top.
 
 ## 📜 Certification
 
