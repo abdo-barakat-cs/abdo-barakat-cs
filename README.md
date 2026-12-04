@@ -1,5 +1,7 @@
 <div align="center">
 
+![Banner](assets/banner.svg)
+
 # Abdelrahman Barakat
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Applied+AI+Engineer;AI+Response+Evaluation;Data+Annotation;Python+Developer)](https://git.io/typing-svg)
@@ -13,12 +15,6 @@
 </div>
 
 > This profile is a manual, not a poster. Everything below is real: no invented numbers, no borrowed claims.
-
-<div align="center">
-
-![vibe coding](assets/vibe-coding.svg)
-
-</div>
 
 ## 📋 Specifications
 
@@ -50,14 +46,6 @@ Evaluating AI responses and annotating data.
 
 </div>
 
-## 💻 Pythonic
-
-<div align="center">
-
-![Pythonic](assets/pythonic.svg)
-
-</div>
-
 ## 📦 Installed packages
 
 | Package | Version | Description |
@@ -67,9 +55,43 @@ Evaluating AI responses and annotating data.
 | [Campus Lost and Found System](https://github.com/abdo-barakat-cs/LostFoundLinkedList) | `v1.0.0` | Java Swing app with SQLite. Hand-built BST, queue, linked lists, merge sort. |
 | [Portfolio](https://github.com/abdo-barakat-cs/portfolio) | `v2026.12` | Personal portfolio site — single self-contained page. |
 
+## 🗺️ How they work
+
+### University Gradebook System
+
+<div align="center">
+
+![Gradebook flow](assets/flow-gradebook.svg)
+
+</div>
+
+### Interactive Lamp Login Page
+
+<div align="center">
+
+![Lamp flow](assets/flow-lamp.svg)
+
+</div>
+
+### Campus Lost and Found System
+
+<div align="center">
+
+![Lost and Found flow](assets/flow-lostfound.svg)
+
+</div>
+
 ## 🌱 Currently learning
 
 - Vibe Coding
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![Tech stack](assets/stack.svg)
+
+</div>
 
 ## 📊 Telemetry
 
@@ -89,7 +111,8 @@ Evaluating AI responses and annotating data.
 - **2026-12** — `docs:` this profile became a manual.
 - **2026-12** — `feat:` added the Campus Lost and Found System.
 - **2026-12** — `feat:` published the portfolio code as its own repo.
-- **2026-12** — `docs:` added vibe coding animation, terminal, Pythonic scene, experience, and the contribution snake.
+- **2026-12** — `docs:` added terminal, experience, learning, and the contribution snake.
+- **2026-12** — `docs:` swapped the custom animations for the Elhadad-style set: animated banner, project flow diagrams, and stack diagram.
 
 ## 📜 Certification
 

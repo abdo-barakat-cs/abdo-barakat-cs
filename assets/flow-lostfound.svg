@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="170" viewBox="0 0 680 170" font-family="'Segoe UI', Ubuntu, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#58a6ff"/></marker>
+  </defs>
+  <rect width="680" height="170" fill="#0d1117"/>
+  <g font-size="13" font-weight="600" fill="#e6edf3" text-anchor="middle">
+    <rect x="20" y="53" width="140" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="90" y="81">User</text>
+    <rect x="190" y="53" width="140" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="260" y="81">Swing GUI</text>
+    <rect x="360" y="53" width="140" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="430" y="81">Data structures</text>
+    <rect x="530" y="53" width="140" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="600" y="81">SQLite</text>
+  </g>
+  <g font-size="11" fill="#7d8590" text-anchor="middle">
+    <text x="90" y="100">reports · claims</text>
+    <text x="260" y="100">search · report · claim</text>
+    <text x="430" y="100">BST · Queue · List</text>
+    <text x="600" y="100" font-size="10.5">items · claims · history</text>
+  </g>
+  <g stroke="#58a6ff" stroke-width="2" stroke-dasharray="5 4">
+    <line x1="160" y1="85" x2="190" y2="85" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+    <line x1="330" y1="85" x2="360" y2="85" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+    <line x1="500" y1="85" x2="530" y2="85" marker-end="url(#arr)"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+  </g>
+</svg>
