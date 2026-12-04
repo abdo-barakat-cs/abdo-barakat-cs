@@ -34,6 +34,7 @@
 | [Interactive Lamp Login Page](https://github.com/abdo-barakat-cs/interactive-lamp-login) | `v2025.10` | Lamp-themed login page — HTML, CSS, JavaScript. Pull the cord, light the lamp. |
 | [Campus Lost and Found System](https://github.com/abdo-barakat-cs/LostFoundLinkedList) | `v1.0.0` | Java Swing app with SQLite. Hand-built BST, queue, linked lists, merge sort. |
 | Boeing 737 MAX documentary intro | `v2026.11` | 31-second cinematic Arabic YouTube intro. 5 scenes, 9:16. |
+| [Portfolio](https://github.com/abdo-barakat-cs/portfolio) | `v2026.12` | Personal portfolio site — single self-contained page. |
 
 ## 📊 Telemetry
 
@@ -48,6 +49,7 @@
 - **2026-11** — `feat:` shipped the Boeing 737 MAX documentary intro (31s).
 - **2026-12** — `docs:` this profile became a manual.
 - **2026-12** — `feat:` added the Campus Lost and Found System.
+- **2026-12** — `feat:` published the portfolio code as its own repo.
 
 ## 📜 Certification
 
