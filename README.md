@@ -30,13 +30,13 @@
 
 ## 💼 Experience
 
-**Computer Science Student** — Alamein International University · 2025 — Present
-
-Studying Computer Science, with coursework projects in Java and Python.
-
 **Applied AI Engineer** — AI Response Evaluation · Data Annotation
 
-Evaluating AI responses and annotating data.
+- Evaluating AI responses and annotating data.
+
+**Computer Science Student** — Alamein International University · 2025 — Present
+
+- Coursework projects in Java and Python.
 
 ## 🖥️ Terminal
 
