@@ -12,7 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-barakat-b1744a39b/)
 [![GitHub Followers](https://img.shields.io/github/followers/abdo-barakat-cs?style=for-the-badge&logo=github)](https://github.com/abdo-barakat-cs)
-[![Portfolio](https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://muse.ai/s/portfolio-tu7ahx0cbxnwxx/VD58_Ljk46Sg6x3sRfkwSw9MSN_EmmCchrrZAzwo1gM)
+[![Portfolio](https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://abdo-barakat-cs.github.io/portfolio/)
 
 </div>
 
@@ -129,7 +129,7 @@ More: [all repositories](https://github.com/abdo-barakat-cs?tab=repositories)
 ## 🔌 Interfaces
 
 - [LinkedIn](https://www.linkedin.com/in/abdelrahman-barakat-b1744a39b/)
-- [Portfolio](https://muse.ai/s/portfolio-tu7ahx0cbxnwxx/VD58_Ljk46Sg6x3sRfkwSw9MSN_EmmCchrrZAzwo1gM)
+- [Portfolio](https://abdo-barakat-cs.github.io/portfolio/)
 - [GitHub](https://github.com/abdo-barakat-cs)
 
 ---
