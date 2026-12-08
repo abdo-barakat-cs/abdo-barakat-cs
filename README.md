@@ -6,7 +6,7 @@
 
 # Abdelrahman Barakat
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Applied+AI+Engineer;AI+Response+Evaluation;Data+Annotation;Python+Developer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+profile;I+am+Abdelrahman+Ahmed+Barakat;Computer+Science+Student;Studying+at+Alamein+International+University;Applied+AI+Engineer;AI+Response+Evaluation;Data+Annotation;Python+Developer;Vibe+Coding)](https://git.io/typing-svg)
 
 **OPERATING MANUAL — v2026.12**
 
