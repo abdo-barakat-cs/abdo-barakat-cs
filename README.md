@@ -56,6 +56,7 @@
 | [Interactive Lamp Login Page](https://github.com/abdo-barakat-cs/interactive-lamp-login) | `v2025.10` | Lamp-themed login page — HTML, CSS, JavaScript. Pull the cord, light the lamp. |
 | [Campus Lost and Found System](https://github.com/abdo-barakat-cs/LostFoundLinkedList) | `v1.0.0` | Java Swing app with SQLite. Hand-built BST, queue, linked lists, merge sort. |
 | [Portfolio](https://github.com/abdo-barakat-cs/portfolio) | `v2026.12` | Personal portfolio site — single self-contained page. |
+| [NOTE](https://github.com/abdo-barakat-cs/note) | `v5` | Arabic RTL finance and notes PWA — budgets, reports, debts, app lock, Android APK. |
 
 More: [all repositories](https://github.com/abdo-barakat-cs?tab=repositories)
 
